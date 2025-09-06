@@ -1,0 +1,9 @@
+body{
+   background-color:black;
+    color: white;
+}
+header{
+    margin-top: 20px;
+      position: fixed;
+display: "flex";
+    }
